@@ -1,0 +1,8 @@
+{
+  "name": "shopping-agent-benchmarks",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "export": "node scripts/export-benchmarks.mjs"
+  }
+}
