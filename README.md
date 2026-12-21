@@ -10,6 +10,7 @@ Monthly reproducible CSV snapshots of cross-border shopping-agent fulfillment tu
 - **[Verified Agent Spreadsheets](https://qcradar.com/spreadsheet)** — 47 live agent profiles combining QC photos, freight snapshots, and FX spreads
 - **[Haul Planner & Volumetric Weight Calculator](https://qcradar.com/haul-planner)** — Plan multi-item parcel weights before dispatch
 - **[Open Methodology Specifications](https://qcradar.github.io/)** · **[Agent Spreadsheet Index](https://qcradar.github.io/agent-spreadsheet-directory.html)** — Detailed measurement formulas, cohort boundaries, and collector safeguards
+- **Official Browser Extensions**: [Chrome Web Store](https://chromewebstore.google.com/detail/qcradar-qc-finder-%E2%80%94-qc-ph/enoklfaobjnbgmjpkofcpfkdkcfpenne) · [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/qcradar-qc-finder-%E2%80%94-qc-ph/nimijaiopcjkgdaandemhachfngonapa) · [Firefox Add-ons (AMO)](https://addons.mozilla.org/en-US/firefox/addon/qcradar-qc-finder/)
 
 ## December 2026 Snapshot Highlights
 
